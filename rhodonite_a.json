@@ -1,6 +1,6 @@
 {
   "description": "Sample tumbled rhodonite, pink with black manganese oxide specks, from Junín, submitted through the mint form (fake data for testing).",
-  "stone_id": "UMINA-2026-RH-01",
+  "umina_id": "UMINA-2026-RH-01",
   "stone_type": "rhodonite",
   "specimen_form": "worked",
   "hs_code": "7103.99.00.00",

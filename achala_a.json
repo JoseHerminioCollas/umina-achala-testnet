@@ -1,9 +1,60 @@
 {
   "description": "Sample pendant with a documented Umiña chrysocolla in 950 silver, submitted through the mint form (fake data for testing).",
-  "stone_id": "ACHALA-2026-PE-99",
+  "achala_id": "ACHALA-2026-PE-99",
   "piece_type": "pendant",
-  "stones": [{ "serial": 1, "stone_id": "UMINA-2026-CH-99" }],
-  "metals": [{ "stone_type": "silver", "fineness": "950", "weight_g": 6.5, "source": "invoice" }],
+  "uminas": [
+    {
+      "description": "Sample chrysocolla cabochon from Arequipa, submitted through the mint form (fake data for testing).",
+      "umina_id": "UMINA-2026-CH-99",
+      "stone_type": "chrysocolla",
+      "specimen_form": "worked",
+      "hs_code": "7103.99.00.00",
+      "jurisdiction": "Peru",
+      "legal_uri": "https://umina-achala.pe/",
+      "vendor_name": "Umiña Achala",
+      "vendor_ruc": "20999887768",
+      "mining_concession": "010253815",
+      "reinfo_id": "10456789124",
+      "reinfo_status": "Vigente",
+      "attributes": {
+        "Weight": "8.7 carats",
+        "Grading": "Collector Grade",
+        "Date Mined": "2026-02-14",
+        "Stone Cut": "Cabochon"
+      },
+      "main_image": {
+        "file": "chrysocolla_a1.png",
+        "description": "View 1 of 3"
+      },
+      "images": [
+        {
+          "file": "chrysocolla_a2.png",
+          "description": "View 2 of 3, turned 120°"
+        },
+        {
+          "file": "chrysocolla_a3.png",
+          "description": "View 3 of 3, turned 240°"
+        }
+      ],
+      "documents": [
+        {
+          "file": "chrysocolla_a_store-receipt.pdf",
+          "description": "Store receipt (sample, fake)"
+        },
+        {
+          "file": "chrysocolla_a_mining-permit.pdf",
+          "description": "Mining concession and extraction permit (sample, fake)"
+        }
+      ]
+    }
+  ],
+  "mounting_materials": [
+    {
+      "type": "silver",
+      "fineness": "950",
+      "weight_g": 6.5
+    }
+  ],
   "technique": "Wire wrapping",
   "artisan_rna": "RNA-112233",
   "hs_code": "7113.11.00.00",
@@ -12,7 +63,17 @@
   "creator": "Joyería Ejemplo S.A.C.",
   "vendor_name": "Joyería Ejemplo S.A.C.",
   "vendor_ruc": "20999887768",
-  "attributes": { "Chain Length": "45 cm" },
-  "main_image": { "file": "chrysocolla_a1.png", "description": "View 1 of 3" },
-  "documents": [{ "file": "chrysocolla_a_store-receipt.pdf", "description": "Silver invoice (sample, fake)" }]
+  "attributes": {
+    "Chain Length": "45 cm"
+  },
+  "main_image": {
+    "file": "chrysocolla_a1.png",
+    "description": "View 1 of 3"
+  },
+  "documents": [
+    {
+      "file": "chrysocolla_a_store-receipt.pdf",
+      "description": "Silver invoice (sample, fake)"
+    }
+  ]
 }

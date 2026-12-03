@@ -1,19 +1,50 @@
 {
   "description": "Sample ring with a documented Umiña milky quartz cabochon in 950 silver, rope-twist bezel and pierced shoulders, submitted through the mint form (fake data for testing).",
-  "stone_id": "ACHALA-2026-RI-01",
+  "achala_id": "ACHALA-2026-RI-01",
   "piece_type": "ring",
-  "stones": [
+  "uminas": [
     {
-      "serial": 26,
-      "stone_id": "UMINA-2026-QZ-03"
+      "description": "Sample milky quartz oval cabochon from Ancash, set in the silver ring of Achala ACHALA-2026-RI-01, submitted through the mint form (fake data for testing).",
+      "umina_id": "UMINA-2026-QZ-03",
+      "stone_type": "quartz",
+      "specimen_form": "worked",
+      "hs_code": "7103.99.00.00",
+      "jurisdiction": "Peru",
+      "legal_uri": "https://umina-achala.pe/",
+      "vendor_name": "Umiña Achala",
+      "vendor_ruc": "20999887768",
+      "mining_concession": "010253815",
+      "reinfo_id": "10456789124",
+      "reinfo_status": "Vigente",
+      "attributes": {
+        "Weight": "11.8 carats",
+        "Grading": "Collector Grade",
+        "Date Mined": "2026-08-14",
+        "Stone Cut": "Cabochon, oval",
+        "Dimensions": "16 × 12 × 7 mm"
+      },
+      "main_image": {
+        "file": "quartz_c1.png",
+        "description": "Front view, set in its ring"
+      },
+      "documents": [
+        {
+          "file": "quartz_c_store-receipt.pdf",
+          "description": "Store receipt (sample, fake)"
+        },
+        {
+          "file": "quartz_c_mining-permit.pdf",
+          "description": "Mining concession and extraction permit (sample, fake)"
+        }
+      ]
     }
   ],
-  "metals": [
+  "mounting_materials": [
     {
-      "stone_type": "silver",
+      "type": "silver",
       "fineness": "950",
       "weight_g": 7.8,
-      "source": "invoice"
+      "document": "achala_c_silver-invoice.pdf"
     }
   ],
   "technique": "Rope-twist bezel, pierced scroll shoulders, oxidized finish",

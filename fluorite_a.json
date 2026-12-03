@@ -1,6 +1,6 @@
 {
   "description": "Sample green fluorite palm stone with banding, from Huánuco, submitted through the mint form (fake data for testing).",
-  "stone_id": "UMINA-2026-FL-01",
+  "umina_id": "UMINA-2026-FL-01",
   "stone_type": "fluorite",
   "specimen_form": "worked",
   "hs_code": "7103.99.00.00",

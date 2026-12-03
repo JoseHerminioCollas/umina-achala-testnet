@@ -1,6 +1,6 @@
 {
   "description": "Fossil ammonite from Cajamarca. Never minted: the mint must refuse it, because fossils are protected by Ley 31204 (refusal test for the testnet run, fake data).",
-  "stone_id": "UMINA-2026-AN-99",
+  "umina_id": "UMINA-2026-AN-99",
   "stone_type": "ammonite",
   "specimen_form": "natural",
   "hs_code": "9705.00.00.00",

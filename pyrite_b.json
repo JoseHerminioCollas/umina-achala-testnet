@@ -1,6 +1,6 @@
 {
   "description": "Sample tumbled pyrite with crystal pockets, heart-shaped, from Ancash, submitted through the mint form (fake data for testing).",
-  "stone_id": "UMINA-2026-PY-02",
+  "umina_id": "UMINA-2026-PY-02",
   "stone_type": "pyrite",
   "specimen_form": "worked",
   "hs_code": "2502.00.00.00",
