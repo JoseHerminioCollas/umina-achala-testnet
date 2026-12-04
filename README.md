@@ -70,6 +70,10 @@ All images are from [Unsplash](https://unsplash.com), under the [Unsplash Licens
 
 **Fossil (ammonite A), never minted:** `ammonite_a.json` is the refusal test of the run: the stone list marks `ammonite` as a fossil, so the mint must refuse it (Ley 31204). It has no documents, because it is never pinned.
 
+**Stones in an Achala are not minted alone:** a stone in a piece of jewelry exists only in its Achala's record, never also as an Umiña token. The stand-alone posts of the stones the Achalas carry (`amethyst_c` to `amethyst_e`, `quartz_c` and `quartz_d`) are kept for their photos and documents, but are not minted. Achala F is the same ring as Achala C (same photo, same quartz), so its post `achala_f` is kept but not minted.
+
+**Not jewelry, minted as Umiña:** Achala A (a chrysocolla pendant whose photo shows only the stone) and Achala E and G (a gold nugget drilled for a cord, with no mounting) read as stones, not jewelry. Their posts `achala_a`, `achala_e` and `achala_g` are kept but not minted; `chrysocolla_a` and `gold_a` are minted as Umiña instead.
+
 The PDFs are made up for testing. Their permit, REINFO and RUC numbers are not real.
 
 ## Storage
